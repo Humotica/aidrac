@@ -1,0 +1,16 @@
+{
+  "package": "aidrac",
+  "registries": {
+    "pypi": {
+      "url": "https://pypi.org/project/aidrac/",
+      "version": "0.2.0",
+      "deprecated": false
+    }
+  },
+  "publish": {
+    "pypi": {
+      "command": "cd /srv/jtel-stack/packages/aidrac && python -m build && twine upload dist/*",
+      "auth": "~/.pypirc [pypi] token"
+    }
+  }
+}
